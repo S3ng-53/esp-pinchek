@@ -1,0 +1,27 @@
+{
+  "board_id": "esp32_devkit_v1",
+  "name": "ESP32 DevKit V1",
+  "architecture": "esp32",
+  "pins": {
+    "0":  { "strapping": true,  "input_only": false, "flash": false, "psram": false, "note": "Boot modu seçimi (LOW = flash modu)" },
+    "1":  { "strapping": false, "input_only": false, "flash": false, "psram": false, "note": "TX0 (Serial Debug)" },
+    "2":  { "strapping": true,  "input_only": false, "flash": false, "psram": false, "note": "Dahili LED; flashing sırasında LOW olmalı" },
+    "3":  { "strapping": false, "input_only": false, "flash": false, "psram": false, "note": "RX0 (Serial Debug)" },
+    "5":  { "strapping": true,  "input_only": false, "flash": false, "psram": false, "note": "Boot sırasında PWM çıkışı verebilir" },
+    "6":  { "strapping": false, "input_only": false, "flash": true,  "psram": false, "note": "SPI Flash SCK - Kullanılmamalı!" },
+    "7":  { "strapping": false, "input_only": false, "flash": true,  "psram": false, "note": "SPI Flash SDO - Kullanılmamalı!" },
+    "8":  { "strapping": false, "input_only": false, "flash": true,  "psram": false, "note": "SPI Flash SDI - Kullanılmamalı!" },
+    "9":  { "strapping": false, "input_only": false, "flash": true,  "psram": false, "note": "SPI Flash SHD - Kullanılmamalı!" },
+    "10": { "strapping": false, "input_only": false, "flash": true,  "psram": false, "note": "SPI Flash SWP - Kullanılmamalı!" },
+    "11": { "strapping": false, "input_only": false, "flash": true,  "psram": false, "note": "SPI Flash CSC - Kullanılmamalı!" },
+    "12": { "strapping": true,  "input_only": false, "flash": false, "psram": false, "note": "Boot sırasında HIGH olursa flash voltajı hatalı ayarlanabilir (MTDI)" },
+    "15": { "strapping": true,  "input_only": false, "flash": false, "psram": false, "note": "Boot sırasında PWM/log çıkışı" },
+    "16": { "strapping": false, "input_only": false, "flash": false, "psram": true,  "note": "WROVER modüllerde PSRAM ile çakışır" },
+    "17": { "strapping": false, "input_only": false, "flash": false, "psram": true,  "note": "WROVER modüllerde PSRAM ile çakışır" },
+    "34": { "strapping": false, "input_only": true,  "flash": false, "psram": false, "note": "Sadece giriş (INPUT_ONLY), dahili pull-up/down yok" },
+    "35": { "strapping": false, "input_only": true,  "flash": false, "psram": false, "note": "Sadece giriş (INPUT_ONLY), dahili pull-up/down yok" },
+    "36": { "strapping": false, "input_only": true,  "flash": false, "psram": false, "note": "Sadece giriş (VP / SENSOR_VP), dahili pull-up/down yok" },
+    "39": { "strapping": false, "input_only": true,  "flash": false, "psram": false, "note": "Sadece giriş (VN / SENSOR_VN), dahili pull-up/down yok" }
+  }
+}
+
