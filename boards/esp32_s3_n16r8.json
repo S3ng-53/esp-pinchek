@@ -1,0 +1,8 @@
+{
+  "name": "ESP32-S3 N16R8 (16MB Flash, 8MB Octal PSRAM)",
+  "flash_pins": [26, 27, 28, 29, 30, 31, 32],
+  "psram_pins": [35, 36, 37],
+  "strapping_pins": [0, 3, 45, 46],
+  "input_only_pins": [],
+  "usb_pins": [19, 20]
+}
